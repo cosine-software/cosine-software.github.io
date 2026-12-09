@@ -1,844 +1,278 @@
-<!doctype html>
-<html lang="en" class="no-js">
-
+<!DOCTYPE html>
+<html lang="en-GB">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link id="favicon" rel="icon" type="image/png">
-
-    <!-- SEO Meta Tags -->
-    <title>Cosine Software | GenAI, Agentic Software & Cloud-Native .NET Consulting</title>
-    <meta name="description" content="Cosine Software builds Generative AI solutions, agentic software, and hyper-scale cloud-native systems with .NET and OpenAI. Consulting, development and mentoring based in Ipswich, UK with global reach.">
-    <meta name="keywords" content="generative AI, GenAI, agentic software, AI agents, LLM, cloud-native, .NET, OpenAI, software consulting, Azure, TypeScript, React, open source, Ipswich, UK">
+    <meta name="theme-color" content="#f6f5f0">
+    <title>AI &amp; Cloud-Native Software Consulting | Cosine Software</title>
+    <meta name="description" content="Generative AI, intelligent agents and cloud-native .NET development. Cosine Software offers hands-on consulting and mentoring from Ipswich, UK, to teams worldwide.">
     <meta name="author" content="Richard Astbury">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://cosine-software.github.io/">
-
-    <!-- Open Graph / Social -->
+    <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Cosine Software | GenAI, Agentic Software & Cloud-Native Consulting">
-    <meta property="og:description" content="Experts in Generative AI, agentic software, and hyper-scale cloud-native systems. Consulting, development and mentoring.">
+    <meta property="og:title" content="Cosine Software | Good ideas. Beautifully engineered.">
+    <meta property="og:description" content="Generative AI, intelligent agents and cloud-native software. Independent consulting, development and mentoring from Ipswich, UK, to teams worldwide.">
     <meta property="og:url" content="https://cosine-software.github.io/">
     <meta property="og:site_name" content="Cosine Software">
     <meta property="og:locale" content="en_GB">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Cosine Software | GenAI, Agentic Software & Cloud-Native Consulting">
-    <meta name="twitter:description" content="Experts in Generative AI, agentic software, and hyper-scale cloud-native systems.">
-
-    <!-- Structured Data -->
+    <meta property="og:image" content="https://cosine-software.github.io/images/social-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cosine Software. Good ideas. Beautifully engineered. AI, agents and cloud-native software.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cosine Software | Good ideas. Beautifully engineered.">
+    <meta name="twitter:description" content="Generative AI, intelligent agents and cloud-native software. Consulting, development and mentoring.">
+    <meta name="twitter:image" content="https://cosine-software.github.io/images/social-card.png">
+    <meta name="twitter:image:alt" content="Cosine Software. Good ideas. Beautifully engineered. AI, agents and cloud-native software.">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Cosine Software",
-        "description": "Cosine Software builds Generative AI solutions, agentic software, and hyper-scale cloud-native systems with .NET and OpenAI. Offering consulting, development and mentoring services.",
-        "url": "https://cosine-software.github.io/",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Ipswich",
-            "addressRegion": "Suffolk",
-            "addressCountry": "GB"
-        },
-        "founder": {
-            "@type": "Person",
-            "name": "Richard Astbury"
-        },
-        "knowsAbout": ["Generative AI", "Agentic Software", "LLMs", "OpenAI", ".NET", "Azure", "Cloud-Native Architecture", "TypeScript", "React", "Node.js"],
-        "serviceType": ["Generative AI Development", "Agentic Software", "Software Consulting", "Software Development", "Technical Mentoring", "Code Reviews", "Open Source Consulting"]
+        "@graph": [
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://cosine-software.github.io/#business",
+                "name": "Cosine Software",
+                "url": "https://cosine-software.github.io/",
+                "logo": "https://cosine-software.github.io/images/favicon.svg",
+                "image": "https://cosine-software.github.io/images/social-card.png",
+                "description": "Independent software consulting, development and mentoring in generative AI, intelligent agents and cloud-native .NET systems.",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Ipswich",
+                    "addressRegion": "Suffolk",
+                    "addressCountry": "GB"
+                },
+                "areaServed": "Worldwide",
+                "founder": { "@id": "https://cosine-software.github.io/#founder" },
+                "knowsAbout": ["Generative AI", "AI agents", "Retrieval-augmented generation", "OpenAI", ".NET", "Microsoft Azure", "Cloud-native architecture", "TypeScript", "React", "Node.js"],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Software consulting and development",
+                    "itemListElement": [
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Generative AI development", "url": "https://cosine-software.github.io/#generative-ai", "serviceType": "LLM applications, RAG pipelines and prompt engineering" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI agent development", "url": "https://cosine-software.github.io/#ai-agents", "serviceType": "Agentic workflows, tool integration and human oversight" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud-native .NET development", "url": "https://cosine-software.github.io/#cloud-native", "serviceType": "Azure architecture and scalable .NET systems" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Technical mentoring", "url": "https://cosine-software.github.io/#mentoring", "serviceType": "Architecture guidance, code reviews and mentoring" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Open source strategy", "url": "https://cosine-software.github.io/#open-source", "serviceType": "Open source projects and community development" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Software development", "url": "https://cosine-software.github.io/#software-development", "serviceType": "Application design and development" } }
+                    ]
+                }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://cosine-software.github.io/#founder",
+                "name": "Richard Astbury",
+                "worksFor": { "@id": "https://cosine-software.github.io/#business" }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://cosine-software.github.io/#website",
+                "url": "https://cosine-software.github.io/",
+                "name": "Cosine Software",
+                "inLanguage": "en-GB",
+                "publisher": { "@id": "https://cosine-software.github.io/#business" }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://cosine-software.github.io/#webpage",
+                "url": "https://cosine-software.github.io/",
+                "name": "AI & Cloud-Native Software Consulting | Cosine Software",
+                "description": "Generative AI, intelligent agents and cloud-native .NET development. Consulting and mentoring from Ipswich, UK, to teams worldwide.",
+                "isPartOf": { "@id": "https://cosine-software.github.io/#website" },
+                "about": { "@id": "https://cosine-software.github.io/#business" },
+                "inLanguage": "en-GB"
+            }
+        ]
     }
     </script>
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <script src="/cosine-logo/index.js"></script>
-
-    <style>
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        :root {
-            --color-primary: #6c3fa0;
-            --color-primary-light: #8b5fcf;
-            --color-accent: #47b2e4;
-            --color-accent-dark: #2d8dbf;
-            --color-dark: #1a1a2e;
-            --color-dark-alt: #16213e;
-            --color-text: #4a4a5a;
-            --color-text-light: #6e6e80;
-            --color-bg: #f8f9fc;
-            --color-card: #ffffff;
-            --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
-            --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.08);
-            --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.12);
-            --radius: 16px;
-            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: var(--font-main);
-            color: var(--color-text);
-            font-size: 17px;
-            line-height: 1.7;
-            background: var(--color-bg);
-            -webkit-font-smoothing: antialiased;
-        }
-
-        .container {
-            max-width: 1140px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        /* ── Navigation ── */
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 100;
-            padding: 18px 0;
-            transition: var(--transition);
-            background: transparent;
-        }
-
-        nav.scrolled {
-            background: rgba(255, 255, 255, 0.92);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            box-shadow: var(--shadow-sm);
-            padding: 12px 0;
-        }
-
-        nav .container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-weight: 600;
-            font-size: 1.2rem;
-            color: white;
-            text-decoration: none;
-            letter-spacing: -0.02em;
-            transition: var(--transition);
-        }
-
-        nav.scrolled .nav-brand {
-            color: var(--color-dark);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 32px;
-            list-style: none;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: rgba(255, 255, 255, 0.85);
-            font-size: 0.92rem;
-            font-weight: 500;
-            transition: var(--transition);
-            position: relative;
-        }
-
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -4px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--color-accent);
-            transition: var(--transition);
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        nav.scrolled .nav-links a {
-            color: var(--color-text);
-        }
-
-        nav.scrolled .nav-links a:hover {
-            color: var(--color-primary);
-        }
-
-        /* ── Hero ── */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-dark-alt) 40%, #0f3460 100%);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(ellipse at 30% 50%, rgba(108, 63, 160, 0.15) 0%, transparent 50%),
-                        radial-gradient(ellipse at 70% 50%, rgba(71, 178, 228, 0.1) 0%, transparent 50%);
-            animation: heroShift 20s ease-in-out infinite;
-        }
-
-        @keyframes heroShift {
-            0%, 100% { transform: translate(0, 0); }
-            50% { transform: translate(3%, -3%); }
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 1;
-            padding: 120px 24px;
-        }
-
-        .hero h1 {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 300;
-            color: white;
-            margin-top: 32px;
-            letter-spacing: -0.03em;
-        }
-
-        .hero h1 strong {
-            font-weight: 700;
-        }
-
-        .hero .tagline {
-            color: rgba(255, 255, 255, 0.6);
-            font-size: 1.15rem;
-            margin-top: 16px;
-            font-weight: 400;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-        }
-
-        .hero .cta-group {
-            margin-top: 48px;
-            display: flex;
-            gap: 16px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 14px 32px;
-            border-radius: 50px;
-            font-size: 0.95rem;
-            font-weight: 600;
-            text-decoration: none;
-            cursor: pointer;
-            border: none;
-            transition: var(--transition);
-            font-family: var(--font-main);
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
-            color: white;
-            box-shadow: 0 4px 20px rgba(108, 63, 160, 0.4);
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(108, 63, 160, 0.5);
-        }
-
-        .btn-outline {
-            background: transparent;
-            color: white;
-            border: 2px solid rgba(255, 255, 255, 0.3);
-        }
-
-        .btn-outline:hover {
-            border-color: white;
-            background: rgba(255, 255, 255, 0.08);
-            transform: translateY(-2px);
-        }
-
-        #canvas {
-            filter: drop-shadow(0px 16px 24px rgba(0, 0, 0, 0.4));
-        }
-
-        /* ── Sections ── */
-        section {
-            padding: 100px 0;
-        }
-
-        .section-header {
-            text-align: center;
-            max-width: 640px;
-            margin: 0 auto 64px;
-        }
-
-        .section-label {
-            display: inline-block;
-            font-size: 0.8rem;
-            font-weight: 700;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            color: var(--color-primary);
-            margin-bottom: 12px;
-        }
-
-        .section-header h2 {
-            font-size: clamp(1.8rem, 3vw, 2.4rem);
-            font-weight: 700;
-            color: var(--color-dark);
-            letter-spacing: -0.02em;
-            line-height: 1.3;
-            padding-bottom: 0;
-        }
-
-        .section-header p {
-            color: var(--color-text-light);
-            margin-top: 16px;
-            font-size: 1.05rem;
-        }
-
-        /* ── Service Cards ── */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 28px;
-        }
-
-        .service-card {
-            background: var(--color-card);
-            border-radius: var(--radius);
-            padding: 40px 32px;
-            text-align: center;
-            box-shadow: var(--shadow-sm);
-            border: 1px solid rgba(0, 0, 0, 0.04);
-            transition: var(--transition);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .service-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
-            opacity: 0;
-            transition: var(--transition);
-        }
-
-        .service-card:hover {
-            transform: translateY(-6px);
-            box-shadow: var(--shadow-lg);
-        }
-
-        .service-card:hover::before {
-            opacity: 1;
-        }
-
-        .service-card .icon-wrap {
-            width: 72px;
-            height: 72px;
-            margin: 0 auto 24px;
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, rgba(108, 63, 160, 0.08), rgba(71, 178, 228, 0.08));
-        }
-
-        .service-card .icon-wrap svg {
-            width: 32px;
-            height: 32px;
-            color: var(--color-primary);
-        }
-
-        .service-card h3 {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--color-dark);
-            margin-bottom: 14px;
-            letter-spacing: -0.01em;
-        }
-
-        .service-card p {
-            color: var(--color-text-light);
-            font-size: 0.95rem;
-            line-height: 1.7;
-        }
-
-        /* ── Tech Section ── */
-        .tech-section {
-            background: white;
-        }
-
-        .tech-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 24px;
-        }
-
-        .tech-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 14px;
-            padding: 32px 16px;
-            border-radius: var(--radius);
-            transition: var(--transition);
-            border: 1px solid transparent;
-        }
-
-        .tech-item:hover {
-            background: var(--color-bg);
-            border-color: rgba(0, 0, 0, 0.06);
-            transform: translateY(-4px);
-        }
-
-        .tech-item img {
-            width: 64px;
-            height: 64px;
-            object-fit: contain;
-            transition: var(--transition);
-        }
-
-        .tech-item:hover img {
-            transform: scale(1.1);
-        }
-
-        .tech-item span {
-            font-size: 0.9rem;
-            font-weight: 600;
-            color: var(--color-dark);
-        }
-
-        /* ── Testimonial ── */
-        .testimonial-section {
-            background: linear-gradient(135deg, var(--color-dark) 0%, #0f3460 100%);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .testimonial-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: radial-gradient(ellipse at 80% 50%, rgba(108, 63, 160, 0.2) 0%, transparent 60%);
-        }
-
-        .testimonial-card {
-            position: relative;
-            z-index: 1;
-            max-width: 700px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .testimonial-card .quote-mark {
-            font-size: 5rem;
-            line-height: 1;
-            color: var(--color-primary-light);
-            opacity: 0.5;
-            font-family: Georgia, serif;
-        }
-
-        .testimonial-card blockquote {
-            font-size: clamp(1.2rem, 2.5vw, 1.6rem);
-            color: white;
-            font-weight: 300;
-            line-height: 1.5;
-            margin-top: -20px;
-        }
-
-        .testimonial-card cite {
-            display: block;
-            margin-top: 24px;
-            color: rgba(255, 255, 255, 0.5);
-            font-style: normal;
-            font-weight: 500;
-            font-size: 1rem;
-        }
-
-        /* ── Contact Section ── */
-        .contact-section {
-            color: #ddd;
-            background-color: var(--color-dark-alt);
-            background-image: url(images/map-image.png);
-            background-repeat: no-repeat;
-            background-position: center;
-            background-size: cover;
-            position: relative;
-        }
-
-        .contact-section::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: rgba(22, 33, 62, 0.88);
-        }
-
-        .contact-inner {
-            position: relative;
-            z-index: 1;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        .contact-inner h2 {
-            font-size: clamp(1.6rem, 3vw, 2.2rem);
-            color: white;
-            font-weight: 700;
-            text-align: center;
-            padding-bottom: 0;
-            margin-bottom: 8px;
-        }
-
-        .contact-inner .subtitle {
-            text-align: center;
-            color: rgba(255, 255, 255, 0.5);
-            margin-bottom: 40px;
-            font-size: 1.05rem;
-        }
-
-        .contact-inner form {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .contact-inner input,
-        .contact-inner textarea {
-            width: 100%;
-            padding: 16px 20px;
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 12px;
-            background: rgba(255, 255, 255, 0.06);
-            color: white;
-            font-family: var(--font-main);
-            font-size: 1rem;
-            transition: var(--transition);
-            outline: none;
-        }
-
-        .contact-inner input::placeholder,
-        .contact-inner textarea::placeholder {
-            color: rgba(255, 255, 255, 0.35);
-        }
-
-        .contact-inner input:focus,
-        .contact-inner textarea:focus {
-            border-color: var(--color-accent);
-            background: rgba(255, 255, 255, 0.08);
-            box-shadow: 0 0 0 3px rgba(71, 178, 228, 0.15);
-        }
-
-        .contact-inner textarea {
-            resize: none;
-            min-height: 140px;
-        }
-
-        .contact-inner .btn-primary {
-            width: 100%;
-            justify-content: center;
-            padding: 16px;
-            font-size: 1rem;
-        }
-
-        /* ── Footer ── */
-        footer {
-            background: #0d0d1a;
-            color: rgba(255, 255, 255, 0.4);
-            text-align: center;
-            padding: 32px 0;
-            font-size: 0.88rem;
-        }
-
-        footer a {
-            color: rgba(255, 255, 255, 0.5);
-            text-decoration: none;
-            transition: var(--transition);
-        }
-
-        footer a:hover {
-            color: white;
-        }
-
-        /* ── Scroll reveal animation ── */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.7s ease, transform 0.7s ease;
-        }
-
-        .reveal.visible,
-        .no-js .reveal {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* ── Responsive ── */
-        @media (max-width: 768px) {
-            .nav-links {
-                display: none;
-            }
-
-            section {
-                padding: 72px 0;
-            }
-
-            .services-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .tech-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        @media (max-width: 480px) {
-            .tech-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-    </style>
+    <script src="/site.js" defer></script>
 </head>
-
 <body>
-
-    <!-- Navigation -->
-    <nav id="navbar" aria-label="Main navigation">
-        <div class="container">
-            <a href="#" class="nav-brand">cosine software</a>
-            <ul class="nav-links">
-                <li><a href="#services">Services</a></li>
-                <li><a href="#technology">Technology</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Hero -->
-    <header class="hero" id="hero">
-        <div class="hero-content">
-            <canvas id="canvas" width="600" height="200" style="max-width: 100%;"></canvas>
-            <canvas id="buffer" width="600" height="200" style="display:none"></canvas>
-            <h1><strong>cosine</strong> software</h1>
-            <p class="tagline">consulting &middot; development &middot; mentoring</p>
-            <div class="cta-group">
-                <a href="#contact" class="btn btn-primary">Get in Touch</a>
-                <a href="#services" class="btn btn-outline">Our Services</a>
-            </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="/" aria-label="Cosine Software home">
+                <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M4 20c5-18 11-18 16 0s11 18 16 0" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+                <span>cosine<span class="brand-light"> software</span><span class="brand-dot">.</span></span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#services">What we do</a></li>
+                    <li><a href="#approach">Our approach</a></li>
+                    <li><a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">&#8599;</span></a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <!-- Services -->
-    <main>
-        <section id="services">
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
             <div class="container">
-                <div class="section-header reveal">
-                    <span class="section-label">What We Do</span>
-                    <h2>AI-Powered Software Consulting &amp; Development</h2>
-                    <p>We help organisations harness Generative AI and build high-performance, cloud-native systems that scale.</p>
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI &amp; cloud-native software consulting</p>
+                        <h1 id="hero-title">Good ideas.<br>Beautifully<br><span class="accent">engineered.</span></h1>
+                        <p class="hero-description">Generative AI. Intelligent agents. Cloud-native software.<br class="desktop-break"> We turn complex challenges into software that works beautifully.</p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="#contact">Let's build something <span aria-hidden="true">&#8599;</span></a>
+                            <a class="text-link" href="#services">Explore our expertise <span aria-hidden="true">&#8595;</span></a>
+                        </div>
+                        <p class="hero-note">Consulting, development &amp; mentoring. Built around you.</p>
+                    </div>
+                    <div class="signal" aria-hidden="true">
+                        <div class="signal-top"><span><span class="signal-dot"></span> THE COSINE PRINCIPLE</span><span>FIG. 01</span></div>
+                        <svg class="signal-plot" viewBox="0 0 500 390" fill="none">
+                            <defs>
+                                <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#deded5" stroke-width="1"/></pattern>
+                                <linearGradient id="wave-fade" x1="20" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#df4c25" stop-opacity=".1"/><stop offset=".3" stop-color="#df4c25"/><stop offset=".75" stop-color="#df4c25"/><stop offset="1" stop-color="#df4c25" stop-opacity=".15"/></linearGradient>
+                            </defs>
+                            <rect x="10" y="12" width="480" height="352" fill="url(#grid)"/>
+                            <path d="M10 188H490M250 12V364" stroke="#b8bbae" stroke-dasharray="4 5"/>
+                            <ellipse cx="250" cy="188" rx="131" ry="131" stroke="#c8cabe"/>
+                            <ellipse cx="250" cy="188" rx="92" ry="131" stroke="#d7d9ce" transform="rotate(-35 250 188)"/>
+                            <path d="M-20 188C25 188 42 57 97 57S174 319 250 319 346 57 402 57 475 188 520 188" stroke="#ddded4" stroke-width="2"/>
+                            <path d="M-20 188C25 188 42 319 97 319S174 57 250 57 346 319 402 319 475 188 520 188" stroke="url(#wave-fade)" stroke-width="3"/>
+                            <path d="M250 188V57M250 188L353 267" stroke="#df4c25" stroke-opacity=".4"/>
+                            <circle cx="250" cy="57" r="13" fill="#df4c25" fill-opacity=".12"/>
+                            <circle cx="250" cy="57" r="5" fill="#df4c25"/>
+                            <circle cx="250" cy="188" r="4" fill="#252b25"/>
+                            <circle cx="353" cy="267" r="4" fill="#df4c25"/>
+                            <g fill="#74796d" font-family="monospace" font-size="10"><text x="260" y="36">IDEA</text><text x="365" y="274">IMPACT</text><text x="20" y="181">0</text><text x="459" y="181">2&#960;</text></g>
+                        </svg>
+                        <div class="signal-caption"><span>Complexity, made clear.</span><span class="signal-coordinates">IDEA / ITERATION / IMPACT</span></div>
+                        <div class="signal-tag"><span class="tag-symbol">&#8599;</span><div>From possibility<br><strong>to production.</strong></div></div>
+                    </div>
+                </div>
+                <div class="hero-bottom">
+                    <p>Small team. <strong>Big-picture thinking.</strong></p>
+                    <a href="#technology">Powered by proven technology <span aria-hidden="true">&#8600;</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="technology" class="technology" aria-labelledby="technology-title">
+            <div class="container technology-inner">
+                <h2 id="technology-title">The right tools. <br>Not just the latest ones.</h2>
+                <ul class="technology-list">
+                    <li><img src="/images/azure.svg" alt="" width="25" height="25"><span>Azure</span></li>
+                    <li><img src="/images/openai.svg" alt="" width="25" height="25"><span>OpenAI</span></li>
+                    <li><img src="/images/netcore.svg" alt="" width="28" height="28"><span>.NET</span></li>
+                    <li><img src="/images/typescript.svg" alt="" width="25" height="25"><span>TypeScript</span></li>
+                    <li><img src="/images/react.svg" alt="" width="28" height="28"><span>React</span></li>
+                    <li><img src="/images/node.svg" alt="" width="28" height="28"><span>Node.js</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="services" class="section services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div><p class="eyebrow">01 / WHAT WE DO</p><h2 id="services-title">Ambitious ideas.<br>Practical expertise.</h2></div>
+                    <p>From your first AI prototype to the systems your business depends on. We bring the thinking and the engineering to move you forward.</p>
                 </div>
                 <div class="services-grid">
-                    <article class="service-card reveal">
-                        <div class="icon-wrap">
-                            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <path d="M12 2a3 3 0 0 0-3 3v1H7a3 3 0 0 0-3 3v1H3a3 3 0 0 0 0 6h1v1a3 3 0 0 0 3 3h1v1a3 3 0 0 0 6 0v-1h1a3 3 0 0 0 3-3v-1h1a3 3 0 0 0 0-6h-1V9a3 3 0 0 0-3-3h-2V5a3 3 0 0 0-3-3zm-1 3a1 1 0 1 1 2 0v3h3a1 1 0 0 1 1 1v3h3a1 1 0 1 1 0 2h-3v3a1 1 0 0 1-1 1h-3v3a1 1 0 1 1-2 0v-3H8a1 1 0 0 1-1-1v-3H4a1 1 0 1 1 0-2h3V9a1 1 0 0 1 1-1h3V5z"/>
-                            </svg>
-                        </div>
-                        <h3>Generative AI Solutions</h3>
-                        <p>We build production-ready <strong>GenAI applications</strong> using <strong>LLMs</strong>, <strong>RAG pipelines</strong>, and <strong>prompt engineering</strong> — turning AI research into real business value.</p>
+                    <article id="generative-ai" class="service-card featured">
+                        <div class="card-top"><span class="service-number">01</span><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m16 3 3.5 9.5L29 16l-9.5 3.5L16 29l-3.5-9.5L3 16l9.5-3.5L16 3Z" stroke="currentColor" stroke-width="1.5"/><path d="m26 2 1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3Z" fill="currentColor"/></svg></div>
+                        <h3>Generative AI,<br>real-world value.</h3>
+                        <p>Put large language models to work. We build GenAI applications, retrieval-augmented generation (RAG) pipelines and prompts that connect AI to your business.</p>
+                        <div class="card-bottom"><span>LLMs / RAG / OPENAI</span><a href="#contact" aria-label="Discuss generative AI development">&#8599;</a></div>
                     </article>
-                    <article class="service-card reveal">
-                        <div class="icon-wrap">
-                            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <path d="M17 8a3 3 0 1 0-4.5-2.6A3 3 0 0 0 7 8H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-2zm-5-3a1 1 0 1 1 0 2 1 1 0 0 1 0-2zM5 10h14v8H5v-8zm3 2v4h2v-4H8zm3 1v3h2v-3h-2zm3-1v4h2v-4h-2z"/>
-                            </svg>
-                        </div>
-                        <h3>Agentic Software</h3>
-                        <p>We design and build <strong>autonomous AI agents</strong> that reason, plan, and act — orchestrating multi-step workflows with <strong>tool use</strong>, <strong>memory</strong>, and <strong>human-in-the-loop</strong> oversight.</p>
+                    <article id="ai-agents" class="service-card">
+                        <div class="card-top"><span class="service-number">02</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="10" y="10" width="12" height="12" rx="3"/><path d="M16 3v7m0 12v7M3 16h7m12 0h7M6 6l5 5m10 10 5 5M6 26l5-5m10-10 5-5"/><circle cx="16" cy="16" r="2"/></svg></div>
+                        <h3>Agents that do<br>more than chat.</h3>
+                        <p>Build intelligent agents that reason, plan and act. Connect tools, orchestrate multi-step workflows and keep people in control with human-in-the-loop oversight.</p>
+                        <div class="card-bottom"><span>AI AGENTS / AUTOMATION</span><a href="#contact" aria-label="Discuss AI agent development">&#8599;</a></div>
                     </article>
-                    <article class="service-card reveal">
-                        <div class="icon-wrap">
-                            <svg viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09zM4.157 8.5H7a.5.5 0 0 1 .478.647L6.11 13.59l5.732-6.09H9a.5.5 0 0 1-.478-.647L9.89 2.41 4.157 8.5z" />
-                            </svg>
-                        </div>
-                        <h3>Hyper-Scale .NET Systems</h3>
-                        <p>We build <strong>cloud-native</strong>, high-scale systems in <strong>.NET</strong> on <strong>Azure</strong> — designed for performance, resilience, and global reach.</p>
+                    <article id="cloud-native" class="service-card">
+                        <div class="card-top"><span class="service-number">03</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 23a6 6 0 1 1 .3-12A8 8 0 0 1 25 13a5 5 0 0 1-1 10"/><path d="m11 20 5-5 5 5m-5-5v14"/></svg></div>
+                        <h3>Cloud-native.<br>Ready for scale.</h3>
+                        <p>High-performance .NET systems on Microsoft Azure. Architecture and development for applications that need to stay responsive, resilient and ready to grow.</p>
+                        <div class="card-bottom"><span>AZURE / .NET / DISTRIBUTED SYSTEMS</span><a href="#contact" aria-label="Discuss cloud-native .NET development">&#8599;</a></div>
                     </article>
-                    <article class="service-card reveal">
-                        <div class="icon-wrap">
-                            <svg viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M4 11H2v3h2v-3zm5-4H7v7h2V7zm5-5h-2v12h2V2zm-2-1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1h-2zM6 7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7zm-5 4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1v-3z" />
-                            </svg>
-                        </div>
-                        <h3>Accelerate Your Development</h3>
-                        <p>We help teams select the right <strong>architecture</strong> and <strong>technology</strong> choices, providing <strong>guidance</strong>, <strong>code reviews</strong> and <strong>mentoring</strong>.</p>
+                    <article id="mentoring" class="service-card">
+                        <div class="card-top"><span class="service-number">04</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 10 12-6 12 6-12 6-12-6Zm5 3v9l7 4 7-4v-9M28 10v12"/></svg></div>
+                        <h3>Better decisions.<br>Stronger teams.</h3>
+                        <p>Make confident architecture and technology choices. Hands-on technical mentoring, code reviews and guidance that help your developers move forward.</p>
+                        <div class="card-bottom"><span>ARCHITECTURE / MENTORING</span><a href="#contact" aria-label="Discuss technical mentoring">&#8599;</a></div>
                     </article>
-                    <article class="service-card reveal">
-                        <div class="icon-wrap">
-                            <svg viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
-                            </svg>
-                        </div>
-                        <h3>Open Source Strategy</h3>
-                        <p>We help you open source your project, <strong>build a community</strong> and tap into the wider skills and experience around the world.</p>
+                    <article id="open-source" class="service-card">
+                        <div class="card-top"><span class="service-number">05</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="6" r="3"/><circle cx="23" cy="8" r="3"/><circle cx="9" cy="26" r="3"/><path d="M9 9v14m14-12v2c0 5-14 4-14 9"/></svg></div>
+                        <h3>Open code.<br>Shared possibility.</h3>
+                        <p>Open source your project with a clear strategy. Build a community and connect with the skills, ideas and experience of developers around the world.</p>
+                        <div class="card-bottom"><span>OPEN SOURCE / COMMUNITY</span><a href="#contact" aria-label="Discuss open source strategy">&#8599;</a></div>
                     </article>
-                    <article class="service-card reveal">
-                        <div class="icon-wrap">
-                            <svg viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <path fill-rule="evenodd" d="M3.1.7a.5.5 0 0 1 .4-.2h9a.5.5 0 0 1 .4.2l2.976 3.974c.149.185.156.45.01.644L8.4 15.3a.5.5 0 0 1-.8 0L.1 5.3a.5.5 0 0 1 0-.6l3-4zm11.386 3.785l-1.806-2.41-.776 2.413 2.582-.003zm-3.633.004l.961-2.989H4.186l.963 2.995 5.704-.006zM5.47 5.495l5.062-.005L8 13.366 5.47 5.495zm-1.371-.999l-.78-2.422-1.818 2.425 2.598-.003zM1.499 5.5l2.92-.003 2.193 6.82L1.5 5.5zm7.889 6.817l2.194-6.828 2.929-.003-5.123 6.831z" />
-                            </svg>
-                        </div>
-                        <h3>Beautiful Software</h3>
-                        <p>We take pride in building software to a high level of quality, across a wide variety of markets. <strong>Talk to us about your next idea</strong>.</p>
+                    <article id="software-development" class="service-card">
+                        <div class="card-top"><span class="service-number">06</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="2"/><path d="M3 11h26m-19 6-3 3 3 3m12-6 3 3-3 3m-7 1 2-8"/></svg></div>
+                        <h3>Thoughtfully built.<br>Beautiful to use.</h3>
+                        <p>Software should feel as good as it works. We bring thoughtful design and careful engineering together to build quality applications for your next idea.</p>
+                        <div class="card-bottom"><span>TYPESCRIPT / REACT / NODE.JS</span><a href="#contact" aria-label="Discuss software development">&#8599;</a></div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- Technology -->
-        <section id="technology" class="tech-section">
+        <section id="approach" class="section approach" aria-labelledby="approach-title">
             <div class="container">
-                <div class="section-header reveal">
-                    <span class="section-label">Our Stack</span>
-                    <h2>Built with the Best Technologies</h2>
-                    <p>We use industry-leading tools and frameworks to deliver robust, scalable solutions.</p>
+                <div class="section-heading">
+                    <div><p class="eyebrow">02 / HOW WE THINK</p><h2 id="approach-title">Less complexity.<br>More possibility.</h2></div>
+                    <p>Good software starts with understanding the problem. We work alongside you, ask the right questions and keep the focus on what matters.</p>
                 </div>
-                <div class="tech-grid reveal">
-                    <div class="tech-item">
-                        <img src="images/azure.svg" alt="Microsoft Azure cloud platform logo" width="64" height="64" loading="lazy">
-                        <span>Microsoft Azure</span>
-                    </div>
-                    <div class="tech-item">
-                        <img src="images/openai.svg" alt="OpenAI artificial intelligence platform logo" width="64" height="64" loading="lazy">
-                        <span>OpenAI</span>
-                    </div>
-                    <div class="tech-item">
-                        <img src="images/netcore.svg" alt=".NET cross-platform development framework logo" width="64" height="64" loading="lazy">
-                        <span>.NET</span>
-                    </div>
-                    <div class="tech-item">
-                        <img src="images/typescript.svg" alt="TypeScript programming language logo" width="64" height="64" loading="lazy">
-                        <span>TypeScript</span>
-                    </div>
-                    <div class="tech-item">
-                        <img src="images/react.svg" alt="React JavaScript UI library logo" width="64" height="64" loading="lazy">
-                        <span>React</span>
-                    </div>
-                    <div class="tech-item">
-                        <img src="images/node.svg" alt="Node.js server-side JavaScript runtime logo" width="64" height="64" loading="lazy">
-                        <span>Node.js</span>
-                    </div>
+                <ol class="approach-grid">
+                    <li><span class="step-number">01 /</span><h3>Understand first.</h3><p>Your goals, your users, your constraints. We get to the heart of the challenge before reaching for a technology.</p></li>
+                    <li><span class="step-number">02 /</span><h3>Build with purpose.</h3><p>The right tools, a clear architecture and working software. Practical progress instead of unnecessary complexity.</p></li>
+                    <li><span class="step-number">03 /</span><h3>Leave you stronger.</h3><p>We share the reasoning, not just the code. Your team gains the understanding to take the next step with confidence.</p></li>
+                </ol>
+                <figure class="testimonial">
+                    <div class="quote-symbol" aria-hidden="true">&ldquo;</div>
+                    <blockquote>Cosine saved the project. They're great to deal with, very competent and fast.</blockquote>
+                    <figcaption><span class="client-line"></span> Bjorn <span class="client-role">/ Client</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="about" class="section about" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <div><p class="eyebrow">03 / THE PEOPLE BEHIND THE CODE</p><h2 id="about-title">Independent by design.<br>Collaborative by nature.</h2></div>
+                <div class="about-copy"><p>Cosine Software is an independent software consultancy founded by <strong>Richard Astbury</strong>, based in Ipswich, Suffolk, and working with organisations worldwide.</p><p>We combine hands-on development with consulting and mentoring. Whether you need help exploring AI, scaling a cloud platform or finding a clearer technical direction, we work with your team to turn good ideas into well-built software.</p><a class="text-link" href="#contact">Meet your next collaborator <span aria-hidden="true">&#8599;</span></a></div>
+            </div>
+        </section>
+
+        <section class="section questions" aria-labelledby="questions-title">
+            <div class="container questions-grid">
+                <div><p class="eyebrow">A LITTLE MORE CLARITY</p><h2 id="questions-title">Good questions.<br>Straight answers.</h2></div>
+                <div class="faq-list">
+                    <details><summary>What can you help us build?<span aria-hidden="true">+</span></summary><p>We develop generative AI applications, AI agents and cloud-native software. Our work includes LLM integration, RAG pipelines, agentic workflows, .NET systems on Azure, and applications built with TypeScript, React and Node.js.</p></details>
+                    <details><summary>Can you work with our existing team?<span aria-hidden="true">+</span></summary><p>Yes. We offer architecture guidance, code reviews and technical mentoring as well as hands-on development. We can help your team make technology decisions, work through a specific challenge or develop a new application.</p></details>
+                    <details><summary>Do you only work with clients in the UK?<span aria-hidden="true">+</span></summary><p>No. We are based in Ipswich, Suffolk, UK, and work with clients worldwide. Tell us where your team is based and what you are working on when you get in touch.</p></details>
+                    <details><summary>How do we get started?<span aria-hidden="true">+</span></summary><p>Use the contact form below to tell us about your idea, the challenge you are facing and the kind of help you need. We can then discuss an approach that fits your project and team.</p></details>
                 </div>
             </div>
         </section>
 
-        <!-- Testimonial -->
-        <section class="testimonial-section" aria-label="Client testimonial">
-            <div class="container">
-                <div class="testimonial-card reveal">
-                    <div class="quote-mark" aria-hidden="true">&ldquo;</div>
-                    <blockquote>
-                        Cosine saved the project. They're great to deal with, very competent and fast.
-                    </blockquote>
-                    <cite>&mdash; Bjorn, Client</cite>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="contact-section">
-            <div class="container">
-                <div class="contact-inner reveal">
-                    <h2>Let's Build Something Great</h2>
-                    <p class="subtitle">Based in Ipswich, Suffolk, UK &mdash; working with clients worldwide</p>
-                    <form action="https://formspree.io/f/mknpbgvv" method="POST" aria-label="Contact form">
-                        <label for="email" class="sr-only">Email Address</label>
-                        <input type="email" id="email" name="_replyto" placeholder="Email Address" required>
-                        <label for="message" class="sr-only">Message</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..."></textarea>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
+        <section id="contact" class="section contact" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="contact-copy"><p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> YOUR NEXT CHAPTER STARTS HERE</p><h2 id="contact-title">Let's make<br>something<br><span class="accent">that matters.</span></h2><p>A new idea, a tricky problem or a team that could use a fresh perspective. We'd love to hear about it.</p><div class="contact-location"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg><span>Ipswich, UK <span class="location-divider">/</span> Working worldwide</span></div></div>
+                <form action="https://formspree.io/f/mknpbgvv" method="POST" class="contact-form" aria-label="Project enquiry">
+                    <label for="email">Your email <span>(required)</span></label>
+                    <input type="email" id="email" name="_replyto" autocomplete="email" placeholder="you@company.com" required maxlength="254">
+                    <label for="message">What's on your mind?</label>
+                    <textarea id="message" name="message" rows="5" placeholder="A little about your project, your team, or the challenge you'd like to solve..." maxlength="10000"></textarea>
+                    <button class="button button-primary" type="submit">Start the conversation <span aria-hidden="true">&#8599;</span></button>
+                    <p class="form-note">Your message and email are sent via <a href="https://formspree.io/legal/privacy-policy/">Formspree</a> so we can respond to your enquiry.</p>
+                </form>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Cosine Software &middot; Richard Astbury</p>
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <a class="brand" href="/" aria-label="Cosine Software home"><svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M4 20c5-18 11-18 16 0s11 18 16 0" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span>cosine<span class="brand-light"> software</span><span class="brand-dot">.</span></span></a>
+            <p>Good ideas. Beautifully engineered.</p>
+            <a class="text-link" href="#main">Back to top <span aria-hidden="true">&#8593;</span></a>
         </div>
+        <div class="container footer-bottom"><p>&copy; <span id="year">2026</span> Cosine Software <span aria-hidden="true">/</span> Richard Astbury</p><p>Consulting. Development. Mentoring.</p></div>
     </footer>
-
-    <!-- Screen reader only class -->
-    <style>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
-
-    <script>
-        // Init logo canvas (wrapped so a missing script doesn't block the rest)
-        try { initLogo(); } catch(e) { console.warn('Logo script not loaded:', e); }
-
-        // Remove no-js class now that JS is confirmed working
-        document.documentElement.classList.remove('no-js');
-
-        // Navbar scroll effect
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            navbar.classList.toggle('scrolled', window.scrollY > 60);
-        }, { passive: true });
-
-        // Scroll reveal
-        const revealElements = document.querySelectorAll('.reveal');
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach((entry, i) => {
-                if (entry.isIntersecting) {
-                    setTimeout(() => entry.target.classList.add('visible'), i * 80);
-                    revealObserver.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.15 });
-        revealElements.forEach(el => revealObserver.observe(el));
-
-        // Smooth scroll for anchors
-        document.querySelectorAll('a[href^="#"]').forEach(a => {
-            a.addEventListener('click', e => {
-                e.preventDefault();
-                const target = document.querySelector(a.getAttribute('href'));
-                if (target) target.scrollIntoView({ behavior: 'smooth' });
-            });
-        });
-    </script>
 </body>
-
 </html>

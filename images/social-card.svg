@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+    <rect width="1200" height="630" fill="#f6f5f0"/>
+    <g fill="none" stroke="#dedfd5">
+        <path d="M780 80v470m50-470v470m50-470v470m50-470v470m50-470v470m50-470v470m50-470v470m50-470v470M730 115h420M730 165h420M730 215h420M730 265h420M730 315h420M730 365h420M730 415h420M730 465h420M730 515h420"/>
+        <circle cx="940" cy="315" r="150"/>
+    </g>
+    <path d="M720 315c70 0 100-150 145-150s105 300 150 300 80-150 145-150" fill="none" stroke="#df4c25" stroke-width="4"/>
+    <path d="M66 79c6-20 13-20 19 0s13 20 19 0" fill="none" stroke="#c6401c" stroke-width="4" stroke-linecap="round"/>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#252b25">
+        <text x="120" y="90" font-size="29" font-weight="700" letter-spacing="-1">cosine<tspan font-weight="400"> software</tspan><tspan fill="#c6401c">.</tspan></text>
+        <text x="64" y="239" font-size="84" letter-spacing="-5">Good ideas.</text>
+        <text x="64" y="327" font-size="84" letter-spacing="-5">Beautifully</text>
+        <text x="64" y="415" font-size="84" letter-spacing="-5" fill="#c6401c">engineered.</text>
+        <text x="68" y="493" font-size="21" fill="#656b60">AI, agents &amp; cloud-native software.</text>
+    </g>
+    <path d="M65 545h1070" stroke="#dedfd5"/>
+    <g font-family="monospace" font-size="13" fill="#656b60" letter-spacing="1">
+        <text x="68" y="579">CONSULTING / DEVELOPMENT / MENTORING</text>
+        <text x="878" y="579">COSINE SOFTWARE</text>
+    </g>
+</svg>
