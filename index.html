@@ -82,8 +82,21 @@
                 "description": "Generative AI, intelligent agents and cloud-native .NET development. Consulting and mentoring from Ipswich, UK, to teams worldwide.",
                 "isPartOf": { "@id": "https://cosine-software.github.io/#website" },
                 "about": { "@id": "https://cosine-software.github.io/#business" },
-                "mentions": { "@id": "https://cosine-software.github.io/#shef-project" },
+                "mentions": [
+                    { "@id": "https://cosine-software.github.io/#longitude-project" },
+                    { "@id": "https://cosine-software.github.io/#shef-project" }
+                ],
                 "inLanguage": "en-GB"
+            },
+            {
+                "@type": "SoftwareApplication",
+                "@id": "https://cosine-software.github.io/#longitude-project",
+                "name": "Longitude",
+                "url": "https://cosine-software.github.io/longitude/",
+                "description": "An interactive story atlas that pairs stories of exploration and discovery with maps that follow each chapter.",
+                "applicationCategory": "EducationalApplication",
+                "operatingSystem": "Web browser",
+                "image": "https://cosine-software.github.io/images/longitude.jpg"
             },
             {
                 "@type": "SoftwareApplication",
@@ -227,9 +240,22 @@
         <section id="projects" class="section projects" aria-labelledby="projects-title">
             <div class="container">
                 <div class="section-heading">
-                    <div><p class="eyebrow">IN PRACTICE / EXAMPLE PROJECT</p><h2 id="projects-title">Good ideas, in the wild.</h2></div>
-                    <p>A specialist problem. A practical tool. Here's what thoughtful software engineering looks like in action.</p>
+                    <div><p class="eyebrow">IN PRACTICE / EXAMPLE PROJECTS</p><h2 id="projects-title">Good ideas, in the wild.</h2></div>
+                    <p>Two ways to explore the world through data: follow a journey on a map, or see what a river gauge recorded.</p>
                 </div>
+                <article class="project-card" aria-labelledby="longitude-title">
+                    <div class="project-copy">
+                        <p class="eyebrow">CARTOGRAPHY / STORYTELLING</p>
+                        <h3 id="longitude-title">Longitude</h3>
+                        <p>Follow Shackleton into Antarctic waters or trace the changing coastline of Hawai&#699;i. Longitude is an interactive atlas that tells each story through the places where it happened.</p>
+                        <p>Scroll through the chapters to move the map, or press play for a guided journey. Linked sources let you explore the evidence behind each story.</p>
+                        <ul class="project-tags" aria-label="Project technologies"><li>React</li><li>TypeScript</li><li>OpenLayers</li><li>GeoJSON</li></ul>
+                        <a class="button button-primary" href="https://cosine-software.github.io/longitude/">Explore Longitude <span aria-hidden="true">&#8599;</span></a>
+                    </div>
+                    <a class="project-preview" href="https://cosine-software.github.io/longitude/" aria-label="Open Longitude">
+                        <img src="/images/longitude.jpg" alt="Longitude showing Shackleton’s Endurance expedition alongside a map of the Antarctic journey." width="1280" height="830" loading="lazy" decoding="async">
+                    </a>
+                </article>
                 <article class="project-card" aria-labelledby="shef-title">
                     <div class="project-copy">
                         <p class="eyebrow">HYDROLOGY / DATA VISUALISATION</p>

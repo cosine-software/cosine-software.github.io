@@ -95,6 +95,7 @@ h2 { font-size: clamp(35px, 3.6vw, 49px); }
 .card-bottom a:hover { background: #e5e6da; }
 .projects { padding-top: 0; }
 .project-card { display: grid; grid-template-columns: .9fr 1.4fr; align-items: center; gap: 48px; padding: 40px; background: #eeeee5; border: 1px solid var(--line); border-radius: 4px; }
+.project-card + .project-card { margin-top: 24px; }
 .project-copy .eyebrow { color: var(--orange); margin-bottom: 18px; }
 .project-copy h3 { font-size: 37px; }
 .project-copy > p:not(.eyebrow) { margin-top: 18px; font-size: 13px; line-height: 1.9; color: var(--muted); }
