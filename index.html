@@ -313,13 +313,18 @@
         <section id="contact" class="section contact" aria-labelledby="contact-title">
             <div class="container contact-grid">
                 <div class="contact-copy"><p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> YOUR NEXT CHAPTER STARTS HERE</p><h2 id="contact-title">Let's make<br>something<br><span class="accent">that matters.</span></h2><p>A new idea, a tricky problem or a team that could use a fresh perspective. We'd love to hear about it.</p><div class="contact-location"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg><span>Ipswich, UK <span class="location-divider">/</span> Working worldwide</span></div></div>
-                <form action="https://formspree.io/f/mknpbgvv" method="POST" class="contact-form" aria-label="Project enquiry">
+                <form action="https://cosine-contact-6168e666.azurewebsites.net/api/contact" method="POST" class="contact-form" aria-label="Project enquiry">
                     <label for="email">Your email <span>(required)</span></label>
                     <input type="email" id="email" name="_replyto" autocomplete="email" placeholder="you@company.com" required maxlength="254">
-                    <label for="message">What's on your mind?</label>
-                    <textarea id="message" name="message" rows="5" placeholder="A little about your project, your team, or the challenge you'd like to solve..." maxlength="10000"></textarea>
+                    <label for="message">What's on your mind? <span>(required)</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="A little about your project, your team, or the challenge you'd like to solve..." required maxlength="10000"></textarea>
+                    <div class="contact-trap" aria-hidden="true">
+                        <label for="website">Website</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
                     <button class="button button-primary" type="submit">Start the conversation <span aria-hidden="true">&#8599;</span></button>
-                    <p class="form-note">Your message and email are sent via <a href="https://formspree.io/legal/privacy-policy/">Formspree</a> so we can respond to your enquiry.</p>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                    <p class="form-note">Your email and message are sent via Microsoft Azure and email so we can respond to your enquiry.</p>
                 </form>
             </div>
         </section>

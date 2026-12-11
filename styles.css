@@ -151,6 +151,9 @@ h2 { font-size: clamp(35px, 3.6vw, 49px); }
 .contact-form textarea { resize: vertical; min-height: 145px; margin-bottom: 18px; }
 .contact-form input::placeholder, .contact-form textarea::placeholder { color: #747969; opacity: 1; }
 .contact-form .button { width: 100%; }
+.contact-form .button:disabled { opacity: .7; cursor: wait; }
+.contact-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.form-status:not(:empty) { margin-top: 15px; font-size: 12px; }
 .form-note { margin-top: 15px; color: var(--muted); font-size: 10px; line-height: 1.7; }
 .form-note a { text-underline-offset: 2px; }
 .site-footer { padding-top: 42px; }
